@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: "Ecoli_OriTer_Analysis: Replication Origin (Ori) and Terminus (Ter) Detection in E. coli K-12 MG1655"
+message: "If you use this repository or notebooks, please cite it using the metadata below."
+type: software
+authors:
+  - given-names: Alireza
+    family-names: Lashkarbolooki
+repository-code: "https://github.com/AlirezaLashkar/Ecoli_OriTer_Analysis"
+url: "https://alirezalashkar.github.io/"
+license: MIT
+keywords:
+  - bioinformatics
+  - genomics
+  - ecoli
+  - gc-skew
+  - replication-origin
